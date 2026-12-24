@@ -231,7 +231,7 @@
   :root {
     --bgColor-default: transparent !important;
     --bgColor-muted: transparent !important;
-    --bgColor-inset: rgba(19, 13, 9, 0.35) !important;
+    --bgColor-inset: transparent !important;
     --bgColor-emphasis: #2f241a !important;
     --bgColor-neutral-muted: rgba(83, 69, 59, 0.35) !important;
     --bgColor-accent-emphasis: #f2bc90 !important;
@@ -278,7 +278,7 @@
     /* legacy GitHub variables */
     --color-canvas-default: transparent !important;
     --color-canvas-subtle: transparent !important;
-    --color-canvas-inset: rgba(19, 13, 9, 0.35) !important;
+    --color-canvas-inset: transparent !important;
     --color-fg-default: #f7e2d3 !important;
     --color-fg-muted: #baa89b !important;
     --color-fg-subtle: #837267 !important;
