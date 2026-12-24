@@ -245,6 +245,23 @@
   color: var(--aether-on-surface, #f7e2d3) !important;
 }
 
+/* Menus and panels: popup.css re-declares panel tokens on each popup, so set
+   them on the popup elements themselves instead of only on :root. */
+:is(menupopup, panel) {
+  --panel-background-color: var(--aether-surface-container, #211811) !important;
+  --panel-text-color: var(--aether-on-surface, #f7e2d3) !important;
+  --panel-border-color: var(--aether-outline-variant, #53453b) !important;
+  --panel-separator-color: color-mix(in srgb, var(--aether-outline-variant, #53453b) 60%, transparent) !important;
+  --panel-icon-fill: var(--aether-secondary, #e3c0a5) !important;
+  color-scheme: var(--aether-color-scheme, dark) !important;
+}
+
+menu:where([_moz-menuactive]:not([disabled])),
+menuitem:where([_moz-menuactive]:not([disabled])) {
+  color: var(--aether-on-primary, #5c3816) !important;
+  background-color: var(--aether-primary, #f2bc90) !important;
+}
+
 /* Hover tooltips: avoid the native tooltip's fractional border/pill-radius glitch
    and use the synced Aether palette. */
 tooltip {
