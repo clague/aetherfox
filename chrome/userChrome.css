@@ -248,12 +248,21 @@
 /* Menus and panels: popup.css re-declares panel tokens on each popup, so set
    them on the popup elements themselves instead of only on :root. */
 :is(menupopup, panel) {
-  --panel-background-color: var(--aether-surface-container, #211811) !important;
+  --panel-background-color: color-mix(in srgb, var(--aether-surface-container, #211811) 85%, transparent) !important;
   --panel-text-color: var(--aether-on-surface, #f7e2d3) !important;
   --panel-border-color: var(--aether-outline-variant, #53453b) !important;
   --panel-separator-color: color-mix(in srgb, var(--aether-outline-variant, #53453b) 60%, transparent) !important;
   --panel-icon-fill: var(--aether-secondary, #e3c0a5) !important;
   color-scheme: var(--aether-color-scheme, dark) !important;
+}
+
+:is(menupopup, panel)::part(content) {
+  backdrop-filter: blur(24px) saturate(1.3) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(1.3) !important;
+}
+
+menupopup {
+  font-size: 1.06em !important;
 }
 
 menu:where([_moz-menuactive]:not([disabled])),
