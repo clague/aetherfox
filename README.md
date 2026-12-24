@@ -59,4 +59,3 @@ sudo cp system/firefox/defaults/pref/config-prefs.js /usr/lib/firefox/defaults/p
   - `~/.config/aether/shell.json`
 - `aether-sync.uc.mjs` 每 2 秒轮询上述文件并重写 `chrome/aether-generated.css`
 - 工具提示和地址栏模糊依赖 Firefox 161 + fx-autoconfig；`#urlbar[open]` 高度按 48px 硬编码（`userChrome.css` 与 `urlbar-animation.uc.mjs` 需同步）
-
