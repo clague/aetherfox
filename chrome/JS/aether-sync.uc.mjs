@@ -208,17 +208,46 @@ async function readText(path) {
   }
 }
 
+async function statSig(path) {
+  try {
+    const st = await IOUtils.stat(path);
+    const mtime = st?.lastModified ?? st?.modificationTime;
+    const size = st?.size;
+    if (typeof mtime === "number" && typeof size === "number") {
+      return `${mtime}:${size}`;
+    }
+  } catch (e) {}
+  return null;
+}
+
 let lastSchemeRaw = null;
 let lastShellRaw = null;
+let lastSchemeSig = null;
+let lastShellSig = null;
 let syncing = false;
 
 async function sync(force = false) {
   if (syncing) return;
   syncing = true;
   try {
+    const [schemeSig, shellSig] = await Promise.all([statSig(SCHEME_PATH), statSig(SHELL_PATH)]);
+    if (
+      !force &&
+      schemeSig !== null &&
+      shellSig !== null &&
+      schemeSig === lastSchemeSig &&
+      shellSig === lastShellSig
+    ) {
+      return;
+    }
+
     const [schemeRaw, shellRaw] = await Promise.all([readText(SCHEME_PATH), readText(SHELL_PATH)]);
     if (!schemeRaw) return;
-    if (!force && schemeRaw === lastSchemeRaw && shellRaw === lastShellRaw) return;
+    if (!force && schemeRaw === lastSchemeRaw && shellRaw === lastShellRaw) {
+      lastSchemeSig = schemeSig;
+      lastShellSig = shellSig;
+      return;
+    }
 
     let scheme;
     try {
@@ -234,6 +263,8 @@ async function sync(force = false) {
 
     lastSchemeRaw = schemeRaw;
     lastShellRaw = shellRaw;
+    lastSchemeSig = schemeSig;
+    lastShellSig = shellSig;
 
     const css = buildCSS(scheme, shell);
     const previous = await readText(CSS_PATH);

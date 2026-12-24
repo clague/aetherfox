@@ -69,5 +69,5 @@ Restart Firefox after changes (`userChrome.css` supports hot reload).
 - Aether state files:
   - `~/.local/state/aether/scheme.json`
   - `~/.config/aether/shell.json`
-- `aether-sync.uc.mjs` polls the files above every 2 seconds and rewrites `chrome/aether-generated.css` and `chrome/aether-web-generated.css`
+- `aether-sync.uc.mjs` polls the files above every 2 seconds (checking mtime/size first and only reading contents on change) and rewrites `chrome/aether-generated.css` and `chrome/aether-web-generated.css`
 - Tooltips and urlbar blur require Firefox 161 + fx-autoconfig; `#urlbar[open]` height is hardcoded to 48px (keep `userChrome.css` and `urlbar-animation.uc.mjs` in sync)
