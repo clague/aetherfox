@@ -30,10 +30,11 @@ Aether 配色的 Firefox 界面定制（userChrome / userContent / fx-autoconfig
 一键安装（需要时会通过 sudo 写入系统级 fx-autoconfig 文件）：
 
 ```sh
+cd /path/to/aetherfox
 ./install.sh
 ```
 
-指定其他 profile：
+`install.sh` 会从 `profiles.ini` 自动识别默认 Firefox profile；指定其他 profile：
 
 ```sh
 FIREFOX_PROFILE=/path/to/profile ./install.sh
@@ -41,16 +42,17 @@ FIREFOX_PROFILE=/path/to/profile ./install.sh
 
 手动步骤：
 
-目标 profile：
+目标 profile（示例，替换为自己的 profile 目录）：
 
 ```
 ~/.config/mozilla/firefox/<profile>/
+~/.mozilla/firefox/<profile>/
 ```
 
 同步定制文件：
 
 ```sh
-PROFILE="$HOME/.config/mozilla/firefox/<profile>"
+PROFILE="/path/to/profile"
 rsync -a chrome/ "$PROFILE/chrome/"
 cp -a user.js "$PROFILE/user.js"
 ```

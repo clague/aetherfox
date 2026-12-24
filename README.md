@@ -30,10 +30,11 @@ Firefox UI customization matching the Aether color scheme (userChrome / userCont
 One-command install (uses `sudo` when system-level fx-autoconfig files need updating):
 
 ```sh
+cd /path/to/aetherfox
 ./install.sh
 ```
 
-Use a different profile:
+`install.sh` auto-detects the default Firefox profile from `profiles.ini`; override it with:
 
 ```sh
 FIREFOX_PROFILE=/path/to/profile ./install.sh
@@ -41,16 +42,17 @@ FIREFOX_PROFILE=/path/to/profile ./install.sh
 
 Manual steps:
 
-Target profile:
+Target profile (example; use your own profile directory):
 
 ```
 ~/.config/mozilla/firefox/<profile>/
+~/.mozilla/firefox/<profile>/
 ```
 
 Sync customization files:
 
 ```sh
-PROFILE="$HOME/.config/mozilla/firefox/<profile>"
+PROFILE="/path/to/profile"
 rsync -a chrome/ "$PROFILE/chrome/"
 cp -a user.js "$PROFILE/user.js"
 ```
