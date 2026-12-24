@@ -272,171 +272,171 @@ menuitem:where([_moz-menuactive]:not([disabled])) {
 }
 
 /* Icons for page context menu items (Firefox built-in icons). */
-#contentAreaContextMenu #context-openlinkintab { --menuitem-icon: url("chrome://browser/skin/new-tab.svg"); }
-#contentAreaContextMenu #context-openlink { --menuitem-icon: url("chrome://global/skin/icons/open-in-new.svg"); }
-#contentAreaContextMenu #context-openlinkprivate { --menuitem-icon: url("chrome://browser/skin/privateBrowsing.svg"); }
-#contentAreaContextMenu #context-openlinkincontainertab { --menuitem-icon: url("chrome://browser/skin/tabs.svg"); }
-#contentAreaContextMenu #context-openlinkinusercontext-menu { --menuitem-icon: url("chrome://browser/skin/tabs.svg"); }
-#contentAreaContextMenu #context-openlinkincurrent { --menuitem-icon: url("chrome://browser/skin/open.svg"); }
-#contentAreaContextMenu #context-openlinkinsplitview { --menuitem-icon: url("chrome://browser/skin/split-view-left-16.svg"); }
-#contentAreaContextMenu #context-bookmarklink { --menuitem-icon: url("chrome://browser/skin/bookmark-hollow.svg"); }
-#contentAreaContextMenu #context-bookmarkframe { --menuitem-icon: url("chrome://browser/skin/bookmark-hollow.svg"); }
-#contentAreaContextMenu #context-savelink { --menuitem-icon: url("chrome://browser/skin/save.svg"); }
-#contentAreaContextMenu #context-saveimage { --menuitem-icon: url("chrome://browser/skin/save.svg"); }
-#contentAreaContextMenu #context-savevideo { --menuitem-icon: url("chrome://browser/skin/save.svg"); }
-#contentAreaContextMenu #context-saveaudio { --menuitem-icon: url("chrome://browser/skin/save.svg"); }
-#contentAreaContextMenu #context-savepage { --menuitem-icon: url("chrome://browser/skin/save.svg"); }
-#contentAreaContextMenu #context-saveframe { --menuitem-icon: url("chrome://browser/skin/save.svg"); }
-#contentAreaContextMenu #context-pdfjs-save-page { --menuitem-icon: url("chrome://browser/skin/save.svg"); }
-#contentAreaContextMenu #context-copylink { --menuitem-icon: url("chrome://global/skin/icons/link.svg"); }
-#contentAreaContextMenu #context-copy-link-to-highlight { --menuitem-icon: url("chrome://global/skin/icons/link.svg"); }
-#contentAreaContextMenu #context-copy-clean-link-to-highlight { --menuitem-icon: url("chrome://global/skin/icons/link.svg"); }
-#contentAreaContextMenu #context-copyemail { --menuitem-icon: url("chrome://browser/skin/mail.svg"); }
-#contentAreaContextMenu #context-copyphone { --menuitem-icon: url("chrome://browser/skin/device-phone.svg"); }
-#contentAreaContextMenu #context-copyimage { --menuitem-icon: url("chrome://global/skin/icons/edit-copy.svg"); }
-#contentAreaContextMenu #context-copyimage-contents { --menuitem-icon: url("chrome://global/skin/icons/edit-copy.svg"); }
-#contentAreaContextMenu #context-copyvideourl { --menuitem-icon: url("chrome://global/skin/icons/edit-copy.svg"); }
-#contentAreaContextMenu #context-copyaudiourl { --menuitem-icon: url("chrome://global/skin/icons/edit-copy.svg"); }
-#contentAreaContextMenu #context-copy { --menuitem-icon: url("chrome://global/skin/icons/edit-copy.svg"); }
-#contentAreaContextMenu #context-pdfjs-copy { --menuitem-icon: url("chrome://global/skin/icons/edit-copy.svg"); }
-#contentAreaContextMenu #context-searchselect { --menuitem-icon: url("chrome://global/skin/icons/search-glass.svg"); }
-#contentAreaContextMenu #context-searchselect-private { --menuitem-icon: url("chrome://global/skin/icons/search-glass.svg"); }
-#contentAreaContextMenu #context-translate-selection { --menuitem-icon: url("chrome://browser/skin/translations.svg"); }
-#contentAreaContextMenu #context-take-screenshot { --menuitem-icon: url("chrome://browser/skin/screenshot.svg"); }
-#contentAreaContextMenu #context-sendlinktodevice { --menuitem-icon: url("chrome://browser/skin/send-tab.svg"); }
-#contentAreaContextMenu #context-sendpagetodevice { --menuitem-icon: url("chrome://browser/skin/send-tab.svg"); }
-#contentAreaContextMenu #context-sendimage { --menuitem-icon: url("chrome://browser/skin/send-tab.svg"); }
-#contentAreaContextMenu #context-sendvideo { --menuitem-icon: url("chrome://browser/skin/send-tab.svg"); }
-#contentAreaContextMenu #context-sendaudio { --menuitem-icon: url("chrome://browser/skin/send-tab.svg"); }
-#contentAreaContextMenu #context-reloadimage { --menuitem-icon: url("chrome://global/skin/icons/reload.svg"); }
-#contentAreaContextMenu #context-reloadframe { --menuitem-icon: url("chrome://global/skin/icons/reload.svg"); }
-#contentAreaContextMenu #context-viewimage { --menuitem-icon: url("chrome://global/skin/icons/eye.svg"); }
-#contentAreaContextMenu #context-viewvideo { --menuitem-icon: url("chrome://global/skin/icons/eye.svg"); }
-#contentAreaContextMenu #context-viewimageinfo { --menuitem-icon: url("chrome://global/skin/icons/info.svg"); }
-#contentAreaContextMenu #context-viewinfo { --menuitem-icon: url("chrome://global/skin/icons/info.svg"); }
-#contentAreaContextMenu #context-viewframeinfo { --menuitem-icon: url("chrome://global/skin/icons/info.svg"); }
-#contentAreaContextMenu #context-viewimagedesc { --menuitem-icon: url("chrome://global/skin/icons/info.svg"); }
-#contentAreaContextMenu #context-viewsource { --menuitem-icon: url("chrome://global/skin/icons/developer.svg"); }
-#contentAreaContextMenu #context-viewframesource { --menuitem-icon: url("chrome://global/skin/icons/developer.svg"); }
-#contentAreaContextMenu #context-viewpartialsource-selection { --menuitem-icon: url("chrome://global/skin/icons/developer.svg"); }
-#contentAreaContextMenu #context-inspect { --menuitem-icon: url("chrome://global/skin/icons/developer.svg"); }
-#contentAreaContextMenu #context-inspect-a11y { --menuitem-icon: url("chrome://global/skin/icons/developer.svg"); }
-#contentAreaContextMenu #context-undo { --menuitem-icon: url("chrome://global/skin/icons/undo.svg"); }
-#contentAreaContextMenu #context-pdfjs-undo { --menuitem-icon: url("chrome://global/skin/icons/undo.svg"); }
-#contentAreaContextMenu #context-redo { --menuitem-icon: url("chrome://global/skin/icons/arrow-counterclockwise-16.svg"); }
-#contentAreaContextMenu #context-pdfjs-redo { --menuitem-icon: url("chrome://global/skin/icons/arrow-counterclockwise-16.svg"); }
-#contentAreaContextMenu #context-cut { --menuitem-icon: url("chrome://browser/skin/edit-cut.svg"); }
-#contentAreaContextMenu #context-pdfjs-cut { --menuitem-icon: url("chrome://browser/skin/edit-cut.svg"); }
-#contentAreaContextMenu #context-paste { --menuitem-icon: url("chrome://browser/skin/edit-paste.svg"); }
-#contentAreaContextMenu #context-paste-no-formatting { --menuitem-icon: url("chrome://browser/skin/edit-paste.svg"); }
-#contentAreaContextMenu #context-pdfjs-paste { --menuitem-icon: url("chrome://browser/skin/edit-paste.svg"); }
-#contentAreaContextMenu #context-delete { --menuitem-icon: url("chrome://global/skin/icons/delete.svg"); }
-#contentAreaContextMenu #context-pdfjs-delete { --menuitem-icon: url("chrome://global/skin/icons/delete.svg"); }
-#contentAreaContextMenu #context-pdfjs-delete-page { --menuitem-icon: url("chrome://global/skin/icons/delete.svg"); }
-#contentAreaContextMenu #context-remove-highlight { --menuitem-icon: url("chrome://global/skin/icons/delete.svg"); }
-#contentAreaContextMenu #context-selectall { --menuitem-icon: url("chrome://global/skin/icons/edit-outline.svg"); }
-#contentAreaContextMenu #context-pdfjs-select-all { --menuitem-icon: url("chrome://global/skin/icons/edit-outline.svg"); }
-#contentAreaContextMenu #context-reveal-password { --menuitem-icon: url("chrome://global/skin/icons/eye.svg"); }
-#contentAreaContextMenu #context-print-selection { --menuitem-icon: url("chrome://global/skin/icons/print.svg"); }
-#contentAreaContextMenu #context-printframe { --menuitem-icon: url("chrome://global/skin/icons/print.svg"); }
-#contentAreaContextMenu #context-add-engine { --menuitem-icon: url("chrome://global/skin/icons/search-glass.svg"); }
-#contentAreaContextMenu #context-create-aitab { --menuitem-icon: url("chrome://browser/skin/smart-window-simplified.svg"); }
-#contentAreaContextMenu #context-ask-chat { --menuitem-icon: url("chrome://browser/skin/smart-window-simplified.svg"); }
-#contentAreaContextMenu #context-openframeintab { --menuitem-icon: url("chrome://browser/skin/new-tab.svg"); }
-#contentAreaContextMenu #context-openframe { --menuitem-icon: url("chrome://global/skin/icons/open-in-new.svg"); }
-#contentAreaContextMenu #context-video-fullscreen { --menuitem-icon: url("chrome://browser/skin/fullscreen.svg"); }
-#contentAreaContextMenu #context-leave-dom-fullscreen { --menuitem-icon: url("chrome://browser/skin/fullscreen-exit.svg"); }
-#contentAreaContextMenu #context-video-pictureinpicture { --menuitem-icon: url("chrome://global/skin/icons/open-in-new.svg"); }
-#contentAreaContextMenu #spell-add-to-dictionary { --menuitem-icon: url("chrome://global/skin/icons/plus.svg"); }
-#contentAreaContextMenu #spell-add-dictionaries { --menuitem-icon: url("chrome://global/skin/icons/plus.svg"); }
-#contentAreaContextMenu #spell-add-dictionaries-main { --menuitem-icon: url("chrome://global/skin/icons/plus.svg"); }
-#contentAreaContextMenu #fill-login { --menuitem-icon: url("chrome://browser/skin/login.svg"); }
-#contentAreaContextMenu #fill-login-generated-password { --menuitem-icon: url("chrome://browser/skin/login.svg"); }
-#contentAreaContextMenu #manage-saved-logins { --menuitem-icon: url("chrome://browser/skin/login.svg"); }
-#contentAreaContextMenu #use-relay-mask { --menuitem-icon: url("chrome://browser/skin/mail.svg"); }
+#contentAreaContextMenu #context-openlinkintab { --menuitem-icon: url("chrome://browser/skin/new-tab.svg") !important; }
+#contentAreaContextMenu #context-openlink { --menuitem-icon: url("chrome://global/skin/icons/open-in-new.svg") !important; }
+#contentAreaContextMenu #context-openlinkprivate { --menuitem-icon: url("chrome://browser/skin/privateBrowsing.svg") !important; }
+#contentAreaContextMenu #context-openlinkincontainertab { --menuitem-icon: url("chrome://browser/skin/tabs.svg") !important; }
+#contentAreaContextMenu #context-openlinkinusercontext-menu { --menuitem-icon: url("chrome://browser/skin/tabs.svg") !important; }
+#contentAreaContextMenu #context-openlinkincurrent { --menuitem-icon: url("chrome://browser/skin/open.svg") !important; }
+#contentAreaContextMenu #context-openlinkinsplitview { --menuitem-icon: url("chrome://browser/skin/split-view-left-16.svg") !important; }
+#contentAreaContextMenu #context-bookmarklink { --menuitem-icon: url("chrome://browser/skin/bookmark-hollow.svg") !important; }
+#contentAreaContextMenu #context-bookmarkframe { --menuitem-icon: url("chrome://browser/skin/bookmark-hollow.svg") !important; }
+#contentAreaContextMenu #context-savelink { --menuitem-icon: url("chrome://browser/skin/save.svg") !important; }
+#contentAreaContextMenu #context-saveimage { --menuitem-icon: url("chrome://browser/skin/save.svg") !important; }
+#contentAreaContextMenu #context-savevideo { --menuitem-icon: url("chrome://browser/skin/save.svg") !important; }
+#contentAreaContextMenu #context-saveaudio { --menuitem-icon: url("chrome://browser/skin/save.svg") !important; }
+#contentAreaContextMenu #context-savepage { --menuitem-icon: url("chrome://browser/skin/save.svg") !important; }
+#contentAreaContextMenu #context-saveframe { --menuitem-icon: url("chrome://browser/skin/save.svg") !important; }
+#contentAreaContextMenu #context-pdfjs-save-page { --menuitem-icon: url("chrome://browser/skin/save.svg") !important; }
+#contentAreaContextMenu #context-copylink { --menuitem-icon: url("chrome://global/skin/icons/link.svg") !important; }
+#contentAreaContextMenu #context-copy-link-to-highlight { --menuitem-icon: url("chrome://global/skin/icons/link.svg") !important; }
+#contentAreaContextMenu #context-copy-clean-link-to-highlight { --menuitem-icon: url("chrome://global/skin/icons/link.svg") !important; }
+#contentAreaContextMenu #context-copyemail { --menuitem-icon: url("chrome://browser/skin/mail.svg") !important; }
+#contentAreaContextMenu #context-copyphone { --menuitem-icon: url("chrome://browser/skin/device-phone.svg") !important; }
+#contentAreaContextMenu #context-copyimage { --menuitem-icon: url("chrome://global/skin/icons/edit-copy.svg") !important; }
+#contentAreaContextMenu #context-copyimage-contents { --menuitem-icon: url("chrome://global/skin/icons/edit-copy.svg") !important; }
+#contentAreaContextMenu #context-copyvideourl { --menuitem-icon: url("chrome://global/skin/icons/edit-copy.svg") !important; }
+#contentAreaContextMenu #context-copyaudiourl { --menuitem-icon: url("chrome://global/skin/icons/edit-copy.svg") !important; }
+#contentAreaContextMenu #context-copy { --menuitem-icon: url("chrome://global/skin/icons/edit-copy.svg") !important; }
+#contentAreaContextMenu #context-pdfjs-copy { --menuitem-icon: url("chrome://global/skin/icons/edit-copy.svg") !important; }
+#contentAreaContextMenu #context-searchselect { --menuitem-icon: url("chrome://global/skin/icons/search-glass.svg") !important; }
+#contentAreaContextMenu #context-searchselect-private { --menuitem-icon: url("chrome://global/skin/icons/search-glass.svg") !important; }
+#contentAreaContextMenu #context-translate-selection { --menuitem-icon: url("chrome://browser/skin/translations.svg") !important; }
+#contentAreaContextMenu #context-take-screenshot { --menuitem-icon: url("chrome://browser/skin/screenshot.svg") !important; }
+#contentAreaContextMenu #context-sendlinktodevice { --menuitem-icon: url("chrome://browser/skin/send-tab.svg") !important; }
+#contentAreaContextMenu #context-sendpagetodevice { --menuitem-icon: url("chrome://browser/skin/send-tab.svg") !important; }
+#contentAreaContextMenu #context-sendimage { --menuitem-icon: url("chrome://browser/skin/send-tab.svg") !important; }
+#contentAreaContextMenu #context-sendvideo { --menuitem-icon: url("chrome://browser/skin/send-tab.svg") !important; }
+#contentAreaContextMenu #context-sendaudio { --menuitem-icon: url("chrome://browser/skin/send-tab.svg") !important; }
+#contentAreaContextMenu #context-reloadimage { --menuitem-icon: url("chrome://global/skin/icons/reload.svg") !important; }
+#contentAreaContextMenu #context-reloadframe { --menuitem-icon: url("chrome://global/skin/icons/reload.svg") !important; }
+#contentAreaContextMenu #context-viewimage { --menuitem-icon: url("chrome://global/skin/icons/eye.svg") !important; }
+#contentAreaContextMenu #context-viewvideo { --menuitem-icon: url("chrome://global/skin/icons/eye.svg") !important; }
+#contentAreaContextMenu #context-viewimageinfo { --menuitem-icon: url("chrome://global/skin/icons/info.svg") !important; }
+#contentAreaContextMenu #context-viewinfo { --menuitem-icon: url("chrome://global/skin/icons/info.svg") !important; }
+#contentAreaContextMenu #context-viewframeinfo { --menuitem-icon: url("chrome://global/skin/icons/info.svg") !important; }
+#contentAreaContextMenu #context-viewimagedesc { --menuitem-icon: url("chrome://global/skin/icons/info.svg") !important; }
+#contentAreaContextMenu #context-viewsource { --menuitem-icon: url("chrome://global/skin/icons/developer.svg") !important; }
+#contentAreaContextMenu #context-viewframesource { --menuitem-icon: url("chrome://global/skin/icons/developer.svg") !important; }
+#contentAreaContextMenu #context-viewpartialsource-selection { --menuitem-icon: url("chrome://global/skin/icons/developer.svg") !important; }
+#contentAreaContextMenu #context-inspect { --menuitem-icon: url("chrome://global/skin/icons/developer.svg") !important; }
+#contentAreaContextMenu #context-inspect-a11y { --menuitem-icon: url("chrome://global/skin/icons/developer.svg") !important; }
+#contentAreaContextMenu #context-undo { --menuitem-icon: url("chrome://global/skin/icons/undo.svg") !important; }
+#contentAreaContextMenu #context-pdfjs-undo { --menuitem-icon: url("chrome://global/skin/icons/undo.svg") !important; }
+#contentAreaContextMenu #context-redo { --menuitem-icon: url("chrome://global/skin/icons/arrow-counterclockwise-16.svg") !important; }
+#contentAreaContextMenu #context-pdfjs-redo { --menuitem-icon: url("chrome://global/skin/icons/arrow-counterclockwise-16.svg") !important; }
+#contentAreaContextMenu #context-cut { --menuitem-icon: url("chrome://browser/skin/edit-cut.svg") !important; }
+#contentAreaContextMenu #context-pdfjs-cut { --menuitem-icon: url("chrome://browser/skin/edit-cut.svg") !important; }
+#contentAreaContextMenu #context-paste { --menuitem-icon: url("chrome://browser/skin/edit-paste.svg") !important; }
+#contentAreaContextMenu #context-paste-no-formatting { --menuitem-icon: url("chrome://browser/skin/edit-paste.svg") !important; }
+#contentAreaContextMenu #context-pdfjs-paste { --menuitem-icon: url("chrome://browser/skin/edit-paste.svg") !important; }
+#contentAreaContextMenu #context-delete { --menuitem-icon: url("chrome://global/skin/icons/delete.svg") !important; }
+#contentAreaContextMenu #context-pdfjs-delete { --menuitem-icon: url("chrome://global/skin/icons/delete.svg") !important; }
+#contentAreaContextMenu #context-pdfjs-delete-page { --menuitem-icon: url("chrome://global/skin/icons/delete.svg") !important; }
+#contentAreaContextMenu #context-remove-highlight { --menuitem-icon: url("chrome://global/skin/icons/delete.svg") !important; }
+#contentAreaContextMenu #context-selectall { --menuitem-icon: url("chrome://global/skin/icons/edit-outline.svg") !important; }
+#contentAreaContextMenu #context-pdfjs-select-all { --menuitem-icon: url("chrome://global/skin/icons/edit-outline.svg") !important; }
+#contentAreaContextMenu #context-reveal-password { --menuitem-icon: url("chrome://global/skin/icons/eye.svg") !important; }
+#contentAreaContextMenu #context-print-selection { --menuitem-icon: url("chrome://global/skin/icons/print.svg") !important; }
+#contentAreaContextMenu #context-printframe { --menuitem-icon: url("chrome://global/skin/icons/print.svg") !important; }
+#contentAreaContextMenu #context-add-engine { --menuitem-icon: url("chrome://global/skin/icons/search-glass.svg") !important; }
+#contentAreaContextMenu #context-create-aitab { --menuitem-icon: url("chrome://browser/skin/smart-window-simplified.svg") !important; }
+#contentAreaContextMenu #context-ask-chat { --menuitem-icon: url("chrome://browser/skin/smart-window-simplified.svg") !important; }
+#contentAreaContextMenu #context-openframeintab { --menuitem-icon: url("chrome://browser/skin/new-tab.svg") !important; }
+#contentAreaContextMenu #context-openframe { --menuitem-icon: url("chrome://global/skin/icons/open-in-new.svg") !important; }
+#contentAreaContextMenu #context-video-fullscreen { --menuitem-icon: url("chrome://browser/skin/fullscreen.svg") !important; }
+#contentAreaContextMenu #context-leave-dom-fullscreen { --menuitem-icon: url("chrome://browser/skin/fullscreen-exit.svg") !important; }
+#contentAreaContextMenu #context-video-pictureinpicture { --menuitem-icon: url("chrome://global/skin/icons/open-in-new.svg") !important; }
+#contentAreaContextMenu #spell-add-to-dictionary { --menuitem-icon: url("chrome://global/skin/icons/plus.svg") !important; }
+#contentAreaContextMenu #spell-add-dictionaries { --menuitem-icon: url("chrome://global/skin/icons/plus.svg") !important; }
+#contentAreaContextMenu #spell-add-dictionaries-main { --menuitem-icon: url("chrome://global/skin/icons/plus.svg") !important; }
+#contentAreaContextMenu #fill-login { --menuitem-icon: url("chrome://browser/skin/login.svg") !important; }
+#contentAreaContextMenu #fill-login-generated-password { --menuitem-icon: url("chrome://browser/skin/login.svg") !important; }
+#contentAreaContextMenu #manage-saved-logins { --menuitem-icon: url("chrome://browser/skin/login.svg") !important; }
+#contentAreaContextMenu #use-relay-mask { --menuitem-icon: url("chrome://browser/skin/mail.svg") !important; }
 #contentAreaContextMenu :is(
-  #contentAreaContextMenu #context-openlinkintab,
-  #contentAreaContextMenu #context-openlink,
-  #contentAreaContextMenu #context-openlinkprivate,
-  #contentAreaContextMenu #context-openlinkincontainertab,
-  #contentAreaContextMenu #context-openlinkinusercontext-menu,
-  #contentAreaContextMenu #context-openlinkincurrent,
-  #contentAreaContextMenu #context-openlinkinsplitview,
-  #contentAreaContextMenu #context-bookmarklink,
-  #contentAreaContextMenu #context-bookmarkframe,
-  #contentAreaContextMenu #context-savelink,
-  #contentAreaContextMenu #context-saveimage,
-  #contentAreaContextMenu #context-savevideo,
-  #contentAreaContextMenu #context-saveaudio,
-  #contentAreaContextMenu #context-savepage,
-  #contentAreaContextMenu #context-saveframe,
-  #contentAreaContextMenu #context-pdfjs-save-page,
-  #contentAreaContextMenu #context-copylink,
-  #contentAreaContextMenu #context-copy-link-to-highlight,
-  #contentAreaContextMenu #context-copy-clean-link-to-highlight,
-  #contentAreaContextMenu #context-copyemail,
-  #contentAreaContextMenu #context-copyphone,
-  #contentAreaContextMenu #context-copyimage,
-  #contentAreaContextMenu #context-copyimage-contents,
-  #contentAreaContextMenu #context-copyvideourl,
-  #contentAreaContextMenu #context-copyaudiourl,
-  #contentAreaContextMenu #context-copy,
-  #contentAreaContextMenu #context-pdfjs-copy,
-  #contentAreaContextMenu #context-searchselect,
-  #contentAreaContextMenu #context-searchselect-private,
-  #contentAreaContextMenu #context-translate-selection,
-  #contentAreaContextMenu #context-take-screenshot,
-  #contentAreaContextMenu #context-sendlinktodevice,
-  #contentAreaContextMenu #context-sendpagetodevice,
-  #contentAreaContextMenu #context-sendimage,
-  #contentAreaContextMenu #context-sendvideo,
-  #contentAreaContextMenu #context-sendaudio,
-  #contentAreaContextMenu #context-reloadimage,
-  #contentAreaContextMenu #context-reloadframe,
-  #contentAreaContextMenu #context-viewimage,
-  #contentAreaContextMenu #context-viewvideo,
-  #contentAreaContextMenu #context-viewimageinfo,
-  #contentAreaContextMenu #context-viewinfo,
-  #contentAreaContextMenu #context-viewframeinfo,
-  #contentAreaContextMenu #context-viewimagedesc,
-  #contentAreaContextMenu #context-viewsource,
-  #contentAreaContextMenu #context-viewframesource,
-  #contentAreaContextMenu #context-viewpartialsource-selection,
-  #contentAreaContextMenu #context-inspect,
-  #contentAreaContextMenu #context-inspect-a11y,
-  #contentAreaContextMenu #context-undo,
-  #contentAreaContextMenu #context-pdfjs-undo,
-  #contentAreaContextMenu #context-redo,
-  #contentAreaContextMenu #context-pdfjs-redo,
-  #contentAreaContextMenu #context-cut,
-  #contentAreaContextMenu #context-pdfjs-cut,
-  #contentAreaContextMenu #context-paste,
-  #contentAreaContextMenu #context-paste-no-formatting,
-  #contentAreaContextMenu #context-pdfjs-paste,
-  #contentAreaContextMenu #context-delete,
-  #contentAreaContextMenu #context-pdfjs-delete,
-  #contentAreaContextMenu #context-pdfjs-delete-page,
-  #contentAreaContextMenu #context-remove-highlight,
-  #contentAreaContextMenu #context-selectall,
-  #contentAreaContextMenu #context-pdfjs-select-all,
-  #contentAreaContextMenu #context-reveal-password,
-  #contentAreaContextMenu #context-print-selection,
-  #contentAreaContextMenu #context-printframe,
-  #contentAreaContextMenu #context-add-engine,
-  #contentAreaContextMenu #context-create-aitab,
-  #contentAreaContextMenu #context-ask-chat,
-  #contentAreaContextMenu #context-openframeintab,
-  #contentAreaContextMenu #context-openframe,
-  #contentAreaContextMenu #context-video-fullscreen,
-  #contentAreaContextMenu #context-leave-dom-fullscreen,
-  #contentAreaContextMenu #context-video-pictureinpicture,
-  #contentAreaContextMenu #spell-add-to-dictionary,
-  #contentAreaContextMenu #spell-add-dictionaries,
-  #contentAreaContextMenu #spell-add-dictionaries-main,
-  #contentAreaContextMenu #fill-login,
-  #contentAreaContextMenu #fill-login-generated-password,
-  #contentAreaContextMenu #manage-saved-logins,
-  #contentAreaContextMenu #use-relay-mask
+  #context-openlinkintab,
+  #context-openlink,
+  #context-openlinkprivate,
+  #context-openlinkincontainertab,
+  #context-openlinkinusercontext-menu,
+  #context-openlinkincurrent,
+  #context-openlinkinsplitview,
+  #context-bookmarklink,
+  #context-bookmarkframe,
+  #context-savelink,
+  #context-saveimage,
+  #context-savevideo,
+  #context-saveaudio,
+  #context-savepage,
+  #context-saveframe,
+  #context-pdfjs-save-page,
+  #context-copylink,
+  #context-copy-link-to-highlight,
+  #context-copy-clean-link-to-highlight,
+  #context-copyemail,
+  #context-copyphone,
+  #context-copyimage,
+  #context-copyimage-contents,
+  #context-copyvideourl,
+  #context-copyaudiourl,
+  #context-copy,
+  #context-pdfjs-copy,
+  #context-searchselect,
+  #context-searchselect-private,
+  #context-translate-selection,
+  #context-take-screenshot,
+  #context-sendlinktodevice,
+  #context-sendpagetodevice,
+  #context-sendimage,
+  #context-sendvideo,
+  #context-sendaudio,
+  #context-reloadimage,
+  #context-reloadframe,
+  #context-viewimage,
+  #context-viewvideo,
+  #context-viewimageinfo,
+  #context-viewinfo,
+  #context-viewframeinfo,
+  #context-viewimagedesc,
+  #context-viewsource,
+  #context-viewframesource,
+  #context-viewpartialsource-selection,
+  #context-inspect,
+  #context-inspect-a11y,
+  #context-undo,
+  #context-pdfjs-undo,
+  #context-redo,
+  #context-pdfjs-redo,
+  #context-cut,
+  #context-pdfjs-cut,
+  #context-paste,
+  #context-paste-no-formatting,
+  #context-pdfjs-paste,
+  #context-delete,
+  #context-pdfjs-delete,
+  #context-pdfjs-delete-page,
+  #context-remove-highlight,
+  #context-selectall,
+  #context-pdfjs-select-all,
+  #context-reveal-password,
+  #context-print-selection,
+  #context-printframe,
+  #context-add-engine,
+  #context-create-aitab,
+  #context-ask-chat,
+  #context-openframeintab,
+  #context-openframe,
+  #context-video-fullscreen,
+  #context-leave-dom-fullscreen,
+  #context-video-pictureinpicture,
+  #spell-add-to-dictionary,
+  #spell-add-dictionaries,
+  #spell-add-dictionaries-main,
+  #fill-login,
+  #fill-login-generated-password,
+  #manage-saved-logins,
+  #use-relay-mask
 ) > .menu-icon {
   display: revert !important;
   visibility: inherit !important;
