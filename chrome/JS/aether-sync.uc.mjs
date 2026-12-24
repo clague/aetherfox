@@ -125,6 +125,7 @@ function buildWebCSS(scheme) {
   const mode = scheme?.mode === "light" ? "light" : "dark";
   const surface = hex(c.surface, hex(c.background, mode === "light" ? "#ffffff" : "#171717"));
   const vars = {
+    "--aether-color-scheme": mode,
     "--aether-surface": surface,
     "--aether-surface-dim": hex(c.surfaceDim, surface),
     "--aether-surface-bright": hex(c.surfaceBright, mode === "light" ? "#ffffff" : "#3b383e"),

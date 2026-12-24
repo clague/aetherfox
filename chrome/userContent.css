@@ -372,3 +372,51 @@
     background-image: none !important;
   }
 }
+
+
+@-moz-document url-prefix("about:preferences") {
+  :root {
+    color-scheme: var(--aether-color-scheme, dark) !important;
+    --background-color-canvas: transparent !important;
+    --background-color-box: color-mix(in srgb, var(--aether-surface-container, #211811) 65%, transparent) !important;
+    --background-color-box-info: color-mix(in srgb, var(--aether-surface-container, #211811) 55%, transparent) !important;
+    --background-color-overlay: color-mix(in srgb, var(--aether-surface, #130d09) 55%, transparent) !important;
+    --card-background-color: color-mix(in srgb, var(--aether-surface-container, #211811) 65%, transparent) !important;
+    --card-border-color: color-mix(in srgb, var(--aether-outline, #837267) 30%, transparent) !important;
+    --text-color: var(--aether-on-surface, #f7e2d3) !important;
+    --text-color-deemphasized: var(--aether-on-surface-variant, #baa89b) !important;
+    --text-color-error: var(--aether-error, #f97758) !important;
+    --text-color-accent-primary-selected: var(--aether-on-primary, #5c3816) !important;
+    --border-color: color-mix(in srgb, var(--aether-outline, #837267) 35%, transparent) !important;
+    --border-color-deemphasized: color-mix(in srgb, var(--aether-outline-variant, #53453b) 60%, transparent) !important;
+    --border-color-interactive: color-mix(in srgb, var(--aether-outline, #837267) 60%, transparent) !important;
+    --border-color-interactive-hover: var(--aether-primary, #f2bc90) !important;
+    --color-accent-primary: var(--aether-primary, #f2bc90) !important;
+    --color-accent-primary-hover: color-mix(in srgb, var(--aether-primary, #f2bc90) 78%, white) !important;
+    --color-accent-primary-active: color-mix(in srgb, var(--aether-primary, #f2bc90) 76%, black) !important;
+    --color-accent-primary-selected: var(--aether-primary, #f2bc90) !important;
+    --focus-outline-color: var(--aether-primary, #f2bc90) !important;
+    --link-color: var(--aether-primary, #f2bc90) !important;
+    --link-color-hover: color-mix(in srgb, var(--aether-primary, #f2bc90) 78%, white) !important;
+    --link-color-active: color-mix(in srgb, var(--aether-primary, #f2bc90) 76%, black) !important;
+    --button-background-color: color-mix(in srgb, var(--aether-surface-container-high, #271e16) 55%, transparent) !important;
+    --button-background-color-hover: color-mix(in srgb, var(--aether-primary, #f2bc90) 16%, transparent) !important;
+    --button-background-color-active: color-mix(in srgb, var(--aether-primary, #f2bc90) 28%, transparent) !important;
+    --button-background-color-primary: var(--aether-primary, #f2bc90) !important;
+    --button-background-color-primary-hover: color-mix(in srgb, var(--aether-primary, #f2bc90) 78%, white) !important;
+    --button-background-color-primary-active: color-mix(in srgb, var(--aether-primary, #f2bc90) 76%, black) !important;
+    --button-text-color: var(--aether-on-surface, #f7e2d3) !important;
+    --button-text-color-hover: var(--aether-on-surface, #f7e2d3) !important;
+    --button-text-color-primary: var(--aether-on-primary, #5c3816) !important;
+    --button-border-color: color-mix(in srgb, var(--aether-outline, #837267) 45%, transparent) !important;
+    --button-border-color-hover: color-mix(in srgb, var(--aether-primary, #f2bc90) 45%, transparent) !important;
+    --input-background-color: color-mix(in srgb, var(--aether-surface-container-high, #271e16) 55%, transparent) !important;
+    --input-text-color: var(--aether-on-surface, #f7e2d3) !important;
+    --input-border-color: color-mix(in srgb, var(--aether-outline, #837267) 45%, transparent) !important;
+    --panel-background-color: var(--aether-surface-container, #211811) !important;
+    --panel-border-color: var(--aether-outline-variant, #53453b) !important;
+    --popup-background-color: var(--aether-surface-container, #211811) !important;
+    --dialog-background-color: var(--aether-surface-container-high, #271e16) !important;
+    --dialog-border-color: color-mix(in srgb, var(--aether-outline, #837267) 70%, transparent) !important;
+  }
+}

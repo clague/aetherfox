@@ -8,7 +8,7 @@ Firefox UI customization matching the Aether color scheme (userChrome / userCont
 
 ## Notes
 
-- `chrome/userContent.css` changes web page styles (transparent backgrounds, blur effects, and color overrides for Google, Bilibili, GitHub, Tabliss, etc.) and requires a Firefox restart to take effect. Its Aether palette is synced via `@import "aether-web-generated.css"`; restart Firefox after changing the scheme to reload it.
+- `chrome/userContent.css` changes web page styles (transparent backgrounds, blur effects, and color overrides for Google, Bilibili, GitHub, Firefox settings (about:preferences), Tabliss, etc.) and requires a Firefox restart to take effect. Its Aether palette is synced via `@import "aether-web-generated.css"`; restart Firefox after changing the scheme to reload it.
 - Full transparency requires Tabliss installed, set as the new tab page, and its background set to **Colour Gradient** (the Gradient layer is what the transparency rules make transparent). The Tabliss rules in `userContent.css` match the extension UUID of the current profile; update that UUID when switching profiles.
 - Page transparency depends on `browser.tabs.allow_transparent_browser=true` in `user.js` to show the window background.
 
