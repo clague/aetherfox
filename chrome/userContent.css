@@ -215,6 +215,17 @@
     background-color: transparent !important;
     background-image: none !important;
   }
+
+  /* React repo page: README header bar and latest-commit bar */
+  .Box_3__Na7qEQ,
+  div:has(> nav[aria-label="Repository files"]),
+  nav[aria-label="Repository files"],
+  .bgColor-muted,
+  .OverviewHeaderRow__Z_ScMh,
+  .OverviewHeaderRow__Z_ScMh tr {
+    background-color: transparent !important;
+    background-image: none !important;
+  }
 }
 
 @-moz-document domain("youtube.com") {
