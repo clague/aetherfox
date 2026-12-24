@@ -1,3 +1,5 @@
+@import url("aether-web-generated.css");
+
 /* Tabliss: its base html background is black/white, which flashes before React
    mounts. Keep the base layers transparent from the first paint; the actual
    background component (.Gradient/.Colour/.Image/.Giphy) paints its own layer. */
@@ -86,10 +88,10 @@
 
   /* Google 搜索框：半透明毛玻璃 */
   .RNNXgb {
-    background-color: color-mix(in srgb, var(--xhUGwc, #202124) 55%, transparent) !important;
+    background-color: color-mix(in srgb, var(--aether-surface-container, #211811) 55%, transparent) !important;
     backdrop-filter: blur(18px) saturate(1.4) !important;
     -webkit-backdrop-filter: blur(18px) saturate(1.4) !important;
-    border-color: rgba(255, 255, 255, 0.14) !important;
+    border-color: color-mix(in srgb, var(--aether-on-surface, #f7e2d3) 14%, transparent) !important;
     box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25) !important;
   }
 
@@ -143,21 +145,21 @@
   div.RDmXvc [role="button"],
   div.RDmXvc .Nn35F,
   div.RDmXvc [jsname="rPRdsc"] {
-    background-color: color-mix(in srgb, var(--xhUGwc, #202124) 65%, transparent) !important;
+    background-color: color-mix(in srgb, var(--aether-surface-container, #211811) 65%, transparent) !important;
     background-image: none !important;
     backdrop-filter: blur(18px) saturate(1.4) !important;
     -webkit-backdrop-filter: blur(18px) saturate(1.4) !important;
-    border: 1px solid rgba(255, 255, 255, 0.16) !important;
+    border: 1px solid color-mix(in srgb, var(--aether-on-surface, #f7e2d3) 16%, transparent) !important;
     border-radius: 999px !important;
   }
 
   /* Google AI 提问输入框：半透明毛玻璃 */
   .AgWCw,
   .IbS5tc {
-    background-color: color-mix(in srgb, var(--xhUGwc, #202124) 55%, transparent) !important;
+    background-color: color-mix(in srgb, var(--aether-surface-container, #211811) 55%, transparent) !important;
     backdrop-filter: blur(18px) saturate(1.4) !important;
     -webkit-backdrop-filter: blur(18px) saturate(1.4) !important;
-    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    border: 1px solid color-mix(in srgb, var(--aether-on-surface, #f7e2d3) 14%, transparent) !important;
   }
 
   .AgWCw .LmmD9,
@@ -232,69 +234,69 @@
     --bgColor-default: transparent !important;
     --bgColor-muted: transparent !important;
     --bgColor-inset: transparent !important;
-    --bgColor-emphasis: #2f241a !important;
-    --bgColor-neutral-muted: rgba(83, 69, 59, 0.35) !important;
-    --bgColor-accent-emphasis: #f2bc90 !important;
-    --bgColor-accent-muted: rgba(242, 188, 144, 0.16) !important;
-    --bgColor-success-emphasis: #b5ccba !important;
-    --bgColor-success-muted: rgba(181, 204, 186, 0.16) !important;
-    --bgColor-danger-emphasis: #f97758 !important;
-    --bgColor-danger-muted: rgba(249, 119, 88, 0.16) !important;
-    --bgColor-attention-emphasis: #ffdaa7 !important;
-    --bgColor-attention-muted: rgba(255, 218, 167, 0.16) !important;
-    --fgColor-default: #f7e2d3 !important;
-    --fgColor-muted: #baa89b !important;
-    --fgColor-subtle: #837267 !important;
-    --fgColor-accent: #f2bc90 !important;
-    --fgColor-link: #f2bc90 !important;
-    --fgColor-success: #b5ccba !important;
-    --fgColor-danger: #f97758 !important;
-    --fgColor-attention: #ffdaa7 !important;
-    --borderColor-default: rgba(131, 114, 103, 0.35) !important;
-    --borderColor-muted: rgba(83, 69, 59, 0.6) !important;
-    --borderColor-accent-emphasis: #f2bc90 !important;
-    --borderColor-accent-muted: rgba(242, 188, 144, 0.4) !important;
-    --focus-outline-color: #f2bc90 !important;
-    --control-bgColor-rest: rgba(39, 30, 22, 0.55) !important;
-    --control-bgColor-hover: rgba(242, 188, 144, 0.16) !important;
-    --control-bgColor-active: rgba(242, 188, 144, 0.28) !important;
-    --control-borderColor-rest: rgba(131, 114, 103, 0.45) !important;
-    --control-fgColor-rest: #f7e2d3 !important;
-    --control-fgColor-placeholder: #baa89b !important;
-    --control-transparent-bgColor-hover: rgba(242, 188, 144, 0.16) !important;
-    --control-transparent-bgColor-active: rgba(242, 188, 144, 0.28) !important;
-    --control-checked-bgColor-rest: #f2bc90 !important;
-    --control-checked-bgColor-hover: color-mix(in srgb, #f2bc90 78%, white) !important;
-    --control-checked-bgColor-active: color-mix(in srgb, #f2bc90 76%, black) !important;
-    --control-checked-fgColor-rest: #5c3816 !important;
-    --button-primary-bgColor-rest: #f2bc90 !important;
-    --button-primary-bgColor-hover: color-mix(in srgb, #f2bc90 78%, white) !important;
-    --button-primary-bgColor-active: color-mix(in srgb, #f2bc90 76%, black) !important;
-    --button-primary-fgColor-rest: #5c3816 !important;
-    --overlay-bgColor: rgba(33, 24, 17, 0.94) !important;
-    --overlay-borderColor: #53453b !important;
-    --overlay-backdrop-bgColor: rgba(19, 13, 9, 0.55) !important;
+    --bgColor-emphasis: var(--aether-surface-container-highest, #2f241a) !important;
+    --bgColor-neutral-muted: color-mix(in srgb, var(--aether-outline-variant, #53453b) 35%, transparent) !important;
+    --bgColor-accent-emphasis: var(--aether-primary, #f2bc90) !important;
+    --bgColor-accent-muted: color-mix(in srgb, var(--aether-primary, #f2bc90) 16%, transparent) !important;
+    --bgColor-success-emphasis: var(--aether-success, #b5ccba) !important;
+    --bgColor-success-muted: color-mix(in srgb, var(--aether-success, #b5ccba) 16%, transparent) !important;
+    --bgColor-danger-emphasis: var(--aether-error, #f97758) !important;
+    --bgColor-danger-muted: color-mix(in srgb, var(--aether-error, #f97758) 16%, transparent) !important;
+    --bgColor-attention-emphasis: var(--aether-attention, #ffdaa7) !important;
+    --bgColor-attention-muted: color-mix(in srgb, var(--aether-attention, #ffdaa7) 16%, transparent) !important;
+    --fgColor-default: var(--aether-on-surface, #f7e2d3) !important;
+    --fgColor-muted: var(--aether-on-surface-variant, #baa89b) !important;
+    --fgColor-subtle: var(--aether-outline, #837267) !important;
+    --fgColor-accent: var(--aether-primary, #f2bc90) !important;
+    --fgColor-link: var(--aether-primary, #f2bc90) !important;
+    --fgColor-success: var(--aether-success, #b5ccba) !important;
+    --fgColor-danger: var(--aether-error, #f97758) !important;
+    --fgColor-attention: var(--aether-attention, #ffdaa7) !important;
+    --borderColor-default: color-mix(in srgb, var(--aether-outline, #837267) 35%, transparent) !important;
+    --borderColor-muted: color-mix(in srgb, var(--aether-outline-variant, #53453b) 60%, transparent) !important;
+    --borderColor-accent-emphasis: var(--aether-primary, #f2bc90) !important;
+    --borderColor-accent-muted: color-mix(in srgb, var(--aether-primary, #f2bc90) 40%, transparent) !important;
+    --focus-outline-color: var(--aether-primary, #f2bc90) !important;
+    --control-bgColor-rest: color-mix(in srgb, var(--aether-surface-container-high, #271e16) 55%, transparent) !important;
+    --control-bgColor-hover: color-mix(in srgb, var(--aether-primary, #f2bc90) 16%, transparent) !important;
+    --control-bgColor-active: color-mix(in srgb, var(--aether-primary, #f2bc90) 28%, transparent) !important;
+    --control-borderColor-rest: color-mix(in srgb, var(--aether-outline, #837267) 45%, transparent) !important;
+    --control-fgColor-rest: var(--aether-on-surface, #f7e2d3) !important;
+    --control-fgColor-placeholder: var(--aether-on-surface-variant, #baa89b) !important;
+    --control-transparent-bgColor-hover: color-mix(in srgb, var(--aether-primary, #f2bc90) 16%, transparent) !important;
+    --control-transparent-bgColor-active: color-mix(in srgb, var(--aether-primary, #f2bc90) 28%, transparent) !important;
+    --control-checked-bgColor-rest: var(--aether-primary, #f2bc90) !important;
+    --control-checked-bgColor-hover: color-mix(in srgb, var(--aether-primary, #f2bc90) 78%, white) !important;
+    --control-checked-bgColor-active: color-mix(in srgb, var(--aether-primary, #f2bc90) 76%, black) !important;
+    --control-checked-fgColor-rest: var(--aether-on-primary, #5c3816) !important;
+    --button-primary-bgColor-rest: var(--aether-primary, #f2bc90) !important;
+    --button-primary-bgColor-hover: color-mix(in srgb, var(--aether-primary, #f2bc90) 78%, white) !important;
+    --button-primary-bgColor-active: color-mix(in srgb, var(--aether-primary, #f2bc90) 76%, black) !important;
+    --button-primary-fgColor-rest: var(--aether-on-primary, #5c3816) !important;
+    --overlay-bgColor: color-mix(in srgb, var(--aether-surface-container, #211811) 94%, transparent) !important;
+    --overlay-borderColor: var(--aether-outline-variant, #53453b) !important;
+    --overlay-backdrop-bgColor: color-mix(in srgb, var(--aether-surface, #130d09) 55%, transparent) !important;
 
     /* legacy GitHub variables */
     --color-canvas-default: transparent !important;
     --color-canvas-subtle: transparent !important;
     --color-canvas-inset: transparent !important;
-    --color-fg-default: #f7e2d3 !important;
-    --color-fg-muted: #baa89b !important;
-    --color-fg-subtle: #837267 !important;
-    --color-accent-fg: #f2bc90 !important;
-    --color-accent-emphasis: #f2bc90 !important;
-    --color-accent-subtle: rgba(242, 188, 144, 0.16) !important;
-    --color-border-default: rgba(131, 114, 103, 0.35) !important;
-    --color-border-muted: rgba(83, 69, 59, 0.6) !important;
-    --color-neutral-muted: rgba(83, 69, 59, 0.35) !important;
-    --color-btn-bg: rgba(39, 30, 22, 0.55) !important;
-    --color-btn-hover-bg: rgba(242, 188, 144, 0.16) !important;
-    --color-btn-active-bg: rgba(242, 188, 144, 0.28) !important;
-    --color-btn-text: #f7e2d3 !important;
-    --color-btn-border: rgba(131, 114, 103, 0.45) !important;
+    --color-fg-default: var(--aether-on-surface, #f7e2d3) !important;
+    --color-fg-muted: var(--aether-on-surface-variant, #baa89b) !important;
+    --color-fg-subtle: var(--aether-outline, #837267) !important;
+    --color-accent-fg: var(--aether-primary, #f2bc90) !important;
+    --color-accent-emphasis: var(--aether-primary, #f2bc90) !important;
+    --color-accent-subtle: color-mix(in srgb, var(--aether-primary, #f2bc90) 16%, transparent) !important;
+    --color-border-default: color-mix(in srgb, var(--aether-outline, #837267) 35%, transparent) !important;
+    --color-border-muted: color-mix(in srgb, var(--aether-outline-variant, #53453b) 60%, transparent) !important;
+    --color-neutral-muted: color-mix(in srgb, var(--aether-outline-variant, #53453b) 35%, transparent) !important;
+    --color-btn-bg: color-mix(in srgb, var(--aether-surface-container-high, #271e16) 55%, transparent) !important;
+    --color-btn-hover-bg: color-mix(in srgb, var(--aether-primary, #f2bc90) 16%, transparent) !important;
+    --color-btn-active-bg: color-mix(in srgb, var(--aether-primary, #f2bc90) 28%, transparent) !important;
+    --color-btn-text: var(--aether-on-surface, #f7e2d3) !important;
+    --color-btn-border: color-mix(in srgb, var(--aether-outline, #837267) 45%, transparent) !important;
     --color-header-bg: transparent !important;
-    --color-header-text: #f7e2d3 !important;
+    --color-header-text: var(--aether-on-surface, #f7e2d3) !important;
   }
 }
 

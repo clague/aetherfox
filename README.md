@@ -4,7 +4,7 @@ Aether 配色的 Firefox 界面定制（userChrome / userContent / fx-autoconfig
 
 ## 说明
 
-- `chrome/userContent.css` 会修改网页内容样式（Google、Bilibili、GitHub、Tabliss 等的透明背景、毛玻璃和配色覆盖），需要重启 Firefox 生效。
+- `chrome/userContent.css` 会修改网页内容样式（Google、Bilibili、GitHub、Tabliss 等的透明背景、毛玻璃和配色覆盖），需要重启 Firefox 生效；其中的 Aether 配色通过 `@import "aether-web-generated.css"` 动态同步，方案变化后重启 Firefox 刷新生效。
 - 全透明效果需要安装 Tabliss 并将其设为新标签页；`userContent.css` 中针对 Tabliss 的透明规则按当前 profile 的扩展 UUID 匹配，换 profile 后需同步更新该 UUID。
 - 页面透明依赖 `user.js` 中的 `browser.tabs.allow_transparent_browser=true` 才能显示窗口背景。
 
@@ -12,9 +12,10 @@ Aether 配色的 Firefox 界面定制（userChrome / userContent / fx-autoconfig
 
 - `chrome/userChrome.css`：Firefox 界面样式（浮动地址栏、模糊、工具提示、配色变量等）
 - `chrome/userContent.css`：网页透明与配色规则（Google、Bilibili、GitHub、Tabliss 等）
-- `chrome/JS/aether-sync.uc.mjs`：读取 Aether 配色/透明度并生成 `aether-generated.css`
+- `chrome/JS/aether-sync.uc.mjs`：读取 Aether 配色/透明度并生成 `aether-generated.css` 与 `aether-web-generated.css`
 - `chrome/JS/urlbar-animation.uc.mjs`：地址栏与结果列表展开动画同步
-- `chrome/aether-generated.css`：由 `aether-sync.uc.mjs` 自动生成，可覆盖
+- `chrome/aether-generated.css`：Firefox 界面配色，由 `aether-sync.uc.mjs` 自动生成，可覆盖
+- `chrome/aether-web-generated.css`：网页内容配色变量，由 `aether-sync.uc.mjs` 自动生成，由 `userContent.css` 引入
 - `chrome/utils/`：fx-autoconfig（MrOtherGuy/fx-autoconfig）
 - `user.js`：启动首选项（包含 fx-autoconfig、IME、透明页面和性能项）
 - `system/firefox/`：fx-autoconfig 的系统级加载文件
