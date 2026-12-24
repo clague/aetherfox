@@ -226,6 +226,76 @@
     background-color: transparent !important;
     background-image: none !important;
   }
+
+  /* Primer dark theme -> transparent Aether palette (dashboard & react pages) */
+  :root {
+    --bgColor-default: transparent !important;
+    --bgColor-muted: transparent !important;
+    --bgColor-inset: rgba(19, 13, 9, 0.35) !important;
+    --bgColor-emphasis: #2f241a !important;
+    --bgColor-neutral-muted: rgba(83, 69, 59, 0.35) !important;
+    --bgColor-accent-emphasis: #f2bc90 !important;
+    --bgColor-accent-muted: rgba(242, 188, 144, 0.16) !important;
+    --bgColor-success-emphasis: #b5ccba !important;
+    --bgColor-success-muted: rgba(181, 204, 186, 0.16) !important;
+    --bgColor-danger-emphasis: #f97758 !important;
+    --bgColor-danger-muted: rgba(249, 119, 88, 0.16) !important;
+    --bgColor-attention-emphasis: #ffdaa7 !important;
+    --bgColor-attention-muted: rgba(255, 218, 167, 0.16) !important;
+    --fgColor-default: #f7e2d3 !important;
+    --fgColor-muted: #baa89b !important;
+    --fgColor-subtle: #837267 !important;
+    --fgColor-accent: #f2bc90 !important;
+    --fgColor-link: #f2bc90 !important;
+    --fgColor-success: #b5ccba !important;
+    --fgColor-danger: #f97758 !important;
+    --fgColor-attention: #ffdaa7 !important;
+    --borderColor-default: rgba(131, 114, 103, 0.35) !important;
+    --borderColor-muted: rgba(83, 69, 59, 0.6) !important;
+    --borderColor-accent-emphasis: #f2bc90 !important;
+    --borderColor-accent-muted: rgba(242, 188, 144, 0.4) !important;
+    --focus-outline-color: #f2bc90 !important;
+    --control-bgColor-rest: rgba(39, 30, 22, 0.55) !important;
+    --control-bgColor-hover: rgba(242, 188, 144, 0.16) !important;
+    --control-bgColor-active: rgba(242, 188, 144, 0.28) !important;
+    --control-borderColor-rest: rgba(131, 114, 103, 0.45) !important;
+    --control-fgColor-rest: #f7e2d3 !important;
+    --control-fgColor-placeholder: #baa89b !important;
+    --control-transparent-bgColor-hover: rgba(242, 188, 144, 0.16) !important;
+    --control-transparent-bgColor-active: rgba(242, 188, 144, 0.28) !important;
+    --control-checked-bgColor-rest: #f2bc90 !important;
+    --control-checked-bgColor-hover: color-mix(in srgb, #f2bc90 78%, white) !important;
+    --control-checked-bgColor-active: color-mix(in srgb, #f2bc90 76%, black) !important;
+    --control-checked-fgColor-rest: #5c3816 !important;
+    --button-primary-bgColor-rest: #f2bc90 !important;
+    --button-primary-bgColor-hover: color-mix(in srgb, #f2bc90 78%, white) !important;
+    --button-primary-bgColor-active: color-mix(in srgb, #f2bc90 76%, black) !important;
+    --button-primary-fgColor-rest: #5c3816 !important;
+    --overlay-bgColor: rgba(33, 24, 17, 0.94) !important;
+    --overlay-borderColor: #53453b !important;
+    --overlay-backdrop-bgColor: rgba(19, 13, 9, 0.55) !important;
+
+    /* legacy GitHub variables */
+    --color-canvas-default: transparent !important;
+    --color-canvas-subtle: transparent !important;
+    --color-canvas-inset: rgba(19, 13, 9, 0.35) !important;
+    --color-fg-default: #f7e2d3 !important;
+    --color-fg-muted: #baa89b !important;
+    --color-fg-subtle: #837267 !important;
+    --color-accent-fg: #f2bc90 !important;
+    --color-accent-emphasis: #f2bc90 !important;
+    --color-accent-subtle: rgba(242, 188, 144, 0.16) !important;
+    --color-border-default: rgba(131, 114, 103, 0.35) !important;
+    --color-border-muted: rgba(83, 69, 59, 0.6) !important;
+    --color-neutral-muted: rgba(83, 69, 59, 0.35) !important;
+    --color-btn-bg: rgba(39, 30, 22, 0.55) !important;
+    --color-btn-hover-bg: rgba(242, 188, 144, 0.16) !important;
+    --color-btn-active-bg: rgba(242, 188, 144, 0.28) !important;
+    --color-btn-text: #f7e2d3 !important;
+    --color-btn-border: rgba(131, 114, 103, 0.45) !important;
+    --color-header-bg: transparent !important;
+    --color-header-text: #f7e2d3 !important;
+  }
 }
 
 @-moz-document domain("youtube.com") {
