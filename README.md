@@ -15,6 +15,20 @@ Aether 配色的 Firefox 界面定制（userChrome / userContent / fx-autoconfig
 
 ## 部署
 
+一键安装（需要时会通过 sudo 写入系统级 fx-autoconfig 文件）：
+
+```sh
+./install.sh
+```
+
+指定其他 profile：
+
+```sh
+FIREFOX_PROFILE=/path/to/profile ./install.sh
+```
+
+手动步骤：
+
 目标 profile：
 
 ```
