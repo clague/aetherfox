@@ -1,22 +1,5 @@
 @import url("aether-web-generated.css");
 
-/* Tabliss: its base html background is black/white, which flashes before React
-   mounts. Keep the base layers transparent from the first paint; the actual
-   background component (.Gradient/.Colour/.Image/.Giphy) paints its own layer. */
-@-moz-document url-prefix("moz-extension://00000000-0000-0000-0000-000000000000/") {
-  html,
-  html body,
-  #root,
-  .Dashboard {
-    background: transparent !important;
-  }
-
-  html .Gradient {
-    background-color: transparent !important;
-    background-image: none !important;
-  }
-}
-
 /* Common sites: transparent large background areas (medium level).
    Base layer for all http(s) pages; cards, images, videos and controls stay opaque. */
 @-moz-document url-prefix("http://"), url-prefix("https://") {
