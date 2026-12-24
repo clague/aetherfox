@@ -9,7 +9,7 @@ Aether 配色的 Firefox 界面定制（userChrome / userContent / fx-autoconfig
 ## 说明
 
 - `chrome/userContent.css` 会修改网页内容样式（Google、Bilibili、GitHub、Tabliss 等的透明背景、毛玻璃和配色覆盖），需要重启 Firefox 生效；其中的 Aether 配色通过 `@import "aether-web-generated.css"` 动态同步，方案变化后重启 Firefox 刷新生效。
-- 全透明效果需要安装 Tabliss 并将其设为新标签页；`userContent.css` 中针对 Tabliss 的透明规则按当前 profile 的扩展 UUID 匹配，换 profile 后需同步更新该 UUID。
+- 全透明效果需要安装 Tabliss、将其设为新标签页，并把 Tabliss 背景设为 **Colour Gradient**（透明规则会把 Gradient 图层设为透明）；`userContent.css` 中针对 Tabliss 的规则按当前 profile 的扩展 UUID 匹配，换 profile 后需同步更新该 UUID。
 - 页面透明依赖 `user.js` 中的 `browser.tabs.allow_transparent_browser=true` 才能显示窗口背景。
 
 ## 目录
