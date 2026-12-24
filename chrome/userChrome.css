@@ -1,0 +1,310 @@
+/* Natsumi removed; keep non-Natsumi customizations. */
+
+@import "aether-generated.css";
+
+/* Single translucent window background layer (replaces the removed Natsumi body::before). */
+:root[windowtype*="navigator:browser"] {
+  --chrome-background-opacity: var(--aether-chrome-opacity, 0.81);
+  background-color: transparent !important;
+}
+
+/* Workaround for Firefox bug 1799334: clip-path creates a tile-cache slice that
+   lets chrome backdrop-filter sample the OOP <browser> content. Only applied
+   while the urlbar is open to avoid the always-on GPU cost. */
+:root[windowtype*="navigator:browser"]:has(#urlbar[open]) {
+  clip-path: inset(0);
+}
+
+:root[windowtype*="navigator:browser"] body {
+  background-color: transparent !important;
+  background-image: none !important;
+  appearance: none !important;
+}
+
+/* Put the toolbox above #tabbrowser-tabbox (z-index 2) so the fixed floating urlbar
+   paints over web content, not underneath it. */
+:root[windowtype*="navigator:browser"] #navigator-toolbox {
+  z-index: calc(var(--browser-area-z-index-tabbox, 2) + 1) !important;
+}
+
+:root[windowtype*="navigator:browser"] body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -999;
+  pointer-events: none;
+  background-color: var(--aether-surface, #171717) !important;
+  opacity: var(--chrome-background-opacity) !important;
+}
+
+/* Clear vanilla Firefox chrome surfaces so the single background layer shows through. */
+:root[windowtype*="navigator:browser"] #navigator-toolbox,
+:root[windowtype*="navigator:browser"] #nav-bar,
+:root[windowtype*="navigator:browser"] #PersonalToolbar,
+:root[windowtype*="navigator:browser"] #TabsToolbar,
+:root[windowtype*="navigator:browser"] #sidebar-container,
+:root[windowtype*="navigator:browser"] #sidebar-main,
+:root[windowtype*="navigator:browser"] #sidebar-box,
+:root[windowtype*="navigator:browser"] #vertical-tabs,
+:root[windowtype*="navigator:browser"] #tabbrowser-tabs,
+:root[windowtype*="navigator:browser"] #browser,
+:root[windowtype*="navigator:browser"] #appcontent,
+:root[windowtype*="navigator:browser"] #tabbrowser-tabbox,
+:root[windowtype*="navigator:browser"] #tabbrowser-tabpanels,
+:root[windowtype*="navigator:browser"] .browserContainer,
+:root[windowtype*="navigator:browser"] .browserSidebarContainer,
+:root[windowtype*="navigator:browser"] .browserStack,
+:root[windowtype*="navigator:browser"] #tabbrowser-tabpanels browser {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+/* Remove the 1px border around web content. */
+:root[windowtype*="navigator:browser"] .browserSidebarContainer,
+:root[windowtype*="navigator:browser"] .browserContainer {
+  border: none !important;
+}
+
+/* Center address bar text when the results panel is not open (like Natsumi did). */
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar:not([open]) #urlbar-input {
+  text-align: center !important;
+}
+
+/* Hide the "Extension (Tabliss)" identity chip in the address bar on extension pages. */
+#identity-box.extensionPage {
+  display: none !important;
+}
+
+/* URLbar: single glass surface + border (idle subtler than hover/focus). */
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar:not([open]) {
+  border-color: transparent !important;
+}
+
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar:not([open]) .urlbar-background {
+  background-color: color-mix(in srgb, var(--aether-surface, #130d09) 35%, transparent) !important;
+  backdrop-filter: blur(14px) saturate(1.3) !important;
+  -webkit-backdrop-filter: blur(14px) saturate(1.3) !important;
+  border: 1px solid color-mix(in srgb, currentColor 14%, transparent) !important;
+  border-radius: 16px !important;
+}
+
+:root[windowtype*="navigator:browser"] #navigator-toolbox:hover #urlbar:not([open]) .urlbar-background,
+:root[windowtype*="navigator:browser"] #urlbar:not([open]):is([focused], :focus-within) .urlbar-background {
+  background-color: color-mix(in srgb, var(--aether-surface, #130d09) 55%, transparent) !important;
+  backdrop-filter: blur(18px) saturate(1.4) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(1.4) !important;
+  border: 1px solid color-mix(in srgb, currentColor 24%, transparent) !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18) !important;
+}
+
+/* URLbar badges/pills: no accent fill; transparent at rest, faint hover. */
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar #identity-icon-box,
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar #identity-permission-box,
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar #notification-popup-box,
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar #trust-icon-container,
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar #tracking-protection-icon-container,
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar .searchmode-switcher,
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar .searchmode-switcher::part(button) {
+  --button-background-color-muted: transparent !important;
+  --button-background-color-muted-hover: rgba(255, 255, 255, 0.08) !important;
+  --button-background-color-muted-active: rgba(255, 255, 255, 0.12) !important;
+  --button-background-color-muted-selected: rgba(255, 255, 255, 0.12) !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: 1px solid transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar #identity-icon-box:hover,
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar #identity-permission-box:hover,
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar #notification-popup-box:hover,
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar .searchmode-switcher:hover,
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar .searchmode-switcher:hover::part(button) {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Force the selected content browser onto the clipped rendering path while the
+   urlbar is open, otherwise chrome backdrop-filter cannot sample web content
+   and the blur does nothing (same workaround as Natsumi's backdrop-blur.css). */
+:root[windowtype*="navigator:browser"]:has(#urlbar[open]) #tabbrowser-tabpanels browser,
+:root[windowtype*="navigator:browser"]:has(#urlbar[open]) .browserSidebarContainer[split] browser,
+:root[windowtype*="navigator:browser"]:has(#urlbar[open]) #tabbrowser-tabpanels[splitview] {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Opened address bar: floating centered panel. Keep FF161's native joint-background
+   layout (the two halves overlap/clip by design); only recolor it. */
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar[open] {
+  position: fixed !important;
+  flex-direction: column !important;
+  top: 25vh !important;
+  width: 60vw !important;
+  /* Center with left instead of translate: a transform here makes #urlbar a
+     backdrop root, which stops backdrop-filter from blurring the web page. */
+  left: calc(50vw - min(60vw, 900px) / 2) !important;
+  max-width: 900px !important;
+  --urlbarview-border-radius: 12px !important;
+  --urlbar-background-border-open: 1px solid color-mix(in srgb, currentColor 22%, transparent) !important;
+  --urlbar-background-box-shadow-open: 0 8px 30px rgba(0, 0, 0, 0.35) !important;
+  --urlbar-input-container-outline-open: none !important;
+  --urlbar-input-container-outline-open-focused: none !important;
+}
+
+/* Moving #urlbar out of flow with position:fixed otherwise collapses its container
+   and shrinks the navbar; reserve the normal urlbar+padding height while open. */
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar-container:has(#urlbar[open]) {
+  min-height: calc(var(--urlbar-height) + 2 * var(--urlbar-container-padding-block)) !important;
+}
+
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar[open] .urlbar-input-container {
+  height: 48px !important;
+  padding-block: 5px !important;
+}
+
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar[open] #urlbar-input {
+  font-size: 18px !important;
+}
+
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar[open] #tracking-protection-icon-container,
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar[open] #identity-box,
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar[open] #page-action-buttons,
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar[open] #trust-icon-container {
+  display: none !important;
+}
+
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar[open] .urlbar-input-box {
+  margin-left: 0 !important;
+}
+
+/* Results list: transparent popover rows over the shared urlbar background,
+   positioned and scaled with the same geometry as the panel. */
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar[open] .urlbarView {
+  position: fixed !important;
+  position-area: none !important;
+  position-anchor: auto !important;
+  justify-self: auto !important;
+  align-self: auto !important;
+  inset: auto !important;
+  top: calc(25vh + 48px) !important;
+  left: calc(50vw - (min(60vw, 900px) + 16px) / 2) !important;
+  width: calc(min(60vw, 900px) + 16px) !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding-block-start: 0 !important;
+  overflow: visible !important;
+  display: flex !important;
+}
+
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar[open] .urlbarView-background {
+  display: none !important;
+}
+
+/* Single translucent blurred surface covering both the input row and results. */
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar[open] .urlbar-background {
+  inset-block-start: -8px !important;
+  inset-block-end: calc(-1 * var(--aether-view-height, 0px)) !important;
+  inset-inline: -8px !important;
+  clip-path: none !important;
+  border: 1px solid color-mix(in srgb, currentColor 22%, transparent) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35) !important;
+  background-color: color-mix(in srgb, var(--aether-surface, #130d09) 70%, transparent) !important;
+  background-image: none !important;
+  backdrop-filter: blur(36px) saturate(1.4) !important;
+  -webkit-backdrop-filter: blur(36px) saturate(1.4) !important;
+}
+
+/* Opaque backing only behind the panel area so backdrop-filter also works over
+   transparent pages without making the rest of the content area opaque. */
+:root[windowtype*="navigator:browser"]:has(#urlbar[open]) body::after {
+  content: "";
+  position: fixed;
+  top: calc(25vh - 8px);
+  left: calc(50vw - (min(60vw, 900px) + 16px) / 2);
+  width: calc(min(60vw, 900px) + 16px);
+  height: calc(56px + var(--aether-view-height, 0px));
+  border-radius: 12px;
+  background-color: var(--aether-surface, #130d09);
+  transform-origin: 50% 8px;
+  scale: var(--aether-panel-scale, 1);
+  z-index: -500;
+  pointer-events: none;
+}
+
+:root[windowtype*="navigator:browser"] #navigator-toolbox #urlbar[open][noresults] .urlbarView {
+  display: none !important;
+}
+
+/* Prompt/commonDialog documents load in their own chrome window. */
+:root#commonDialogWindow {
+  background-color: var(--aether-surface-container-high, #271e16) !important;
+  color: var(--aether-on-surface, #f7e2d3) !important;
+}
+
+/* Hover tooltips: avoid the native tooltip's fractional border/pill-radius glitch
+   and use the synced Aether palette. */
+tooltip {
+  appearance: none !important;
+  -moz-default-appearance: none !important;
+  background-color: var(--aether-surface-container, #211811) !important;
+  background-clip: padding-box !important;
+  color: var(--aether-on-surface, #f7e2d3) !important;
+  /* 3px transparent border keeps the whole painted box inside GTK's popup mask,
+     so the 1px outline stays uniform instead of being clipped at the edges. */
+  border: 3px solid transparent !important;
+  border-radius: env(-moz-gtk-csd-tooltip-radius, 10px) !important;
+  box-shadow: inset 0 0 0 1px var(--aether-outline-variant, #53453b) !important;
+  padding: 6px 10px !important;
+}
+
+/* Compact extensions panel (Natsumi-style): hide permission text, compact rows/icons,
+   ellipsis names, hide header and first separator. */
+#unified-extensions-panel {
+  .panel-header {
+    display: none !important;
+  }
+
+  toolbarseparator:first-of-type {
+    display: none !important;
+  }
+
+  .panel-subview-body {
+    margin-top: 6px !important;
+  }
+
+  .unified-extensions-item-action-button {
+    overflow: visible !important;
+    padding-block: 0 !important;
+    max-height: 36px !important;
+
+    .unified-extensions-item-message-deck {
+      display: none !important;
+    }
+
+    .toolbarbutton-icon,
+    .unified-extensions-item-icon {
+      width: 16px !important;
+      height: 16px !important;
+    }
+
+    .unified-extensions-item-contents {
+      margin-right: 6px !important;
+      overflow: hidden;
+    }
+
+    .unified-extensions-item-name {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+  }
+
+  .unified-extensions-item-menu-button {
+    padding-block: 0 !important;
+    max-height: 36px !important;
+  }
+}

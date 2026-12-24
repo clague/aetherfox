@@ -1,0 +1,48 @@
+# aetherfox
+
+Aether 配色的 Firefox 界面定制（userChrome / userContent / fx-autoconfig 脚本）。
+
+## 目录
+
+- `chrome/userChrome.css`：Firefox 界面样式（浮动地址栏、模糊、工具提示、配色变量等）
+- `chrome/userContent.css`：网页透明规则（Google、Bilibili、GitHub、Tabliss 等）
+- `chrome/JS/aether-sync.uc.mjs`：读取 Aether 配色/透明度并生成 `aether-generated.css`
+- `chrome/JS/urlbar-animation.uc.mjs`：地址栏与结果列表展开动画同步
+- `chrome/aether-generated.css`：由 `aether-sync.uc.mjs` 自动生成，可覆盖
+- `chrome/utils/`：fx-autoconfig（MrOtherGuy/fx-autoconfig）
+- `user.js`：启动首选项（包含 fx-autoconfig、IME、透明页面和性能项）
+- `system/firefox/`：fx-autoconfig 的系统级加载文件
+
+## 部署
+
+目标 profile：
+
+```
+~/.config/mozilla/firefox/<profile>/
+```
+
+同步定制文件：
+
+```sh
+PROFILE="$HOME/.config/mozilla/firefox/<profile>"
+rsync -a chrome/ "$PROFILE/chrome/"
+cp -a user.js "$PROFILE/user.js"
+```
+
+系统级 fx-autoconfig 文件（需要 root）：
+
+```sh
+sudo cp system/firefox/config.js /usr/lib/firefox/config.js
+sudo cp system/firefox/defaults/pref/config-prefs.js /usr/lib/firefox/defaults/pref/config-prefs.js
+```
+
+修改后重启 Firefox 生效（`userChrome.css` 可热重载）。
+
+## 运行依赖
+
+- Aether 状态文件：
+  - `~/.local/state/aether/scheme.json`
+  - `~/.config/aether/shell.json`
+- `aether-sync.uc.mjs` 每 2 秒轮询上述文件并重写 `chrome/aether-generated.css`
+- 工具提示和地址栏模糊依赖 Firefox 161 + fx-autoconfig；`#urlbar[open]` 高度按 48px 硬编码（`userChrome.css` 与 `urlbar-animation.uc.mjs` 需同步）
+

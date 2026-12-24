@@ -1,0 +1,291 @@
+/* Tabliss: its base html background is black/white, which flashes before React
+   mounts. Keep the base layers transparent from the first paint; the actual
+   background component (.Gradient/.Colour/.Image/.Giphy) paints its own layer. */
+@-moz-document url-prefix("moz-extension://00000000-0000-0000-0000-000000000000/") {
+  html,
+  html body,
+  #root,
+  .Dashboard {
+    background: transparent !important;
+  }
+
+  html .Gradient {
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+}
+
+/* Common sites: transparent large background areas (medium level).
+   Base layer for all http(s) pages; cards, images, videos and controls stay opaque. */
+@-moz-document url-prefix("http://"), url-prefix("https://") {
+  html,
+  body {
+    background-color: transparent !important;
+  }
+}
+
+@-moz-document domain("google.com"), domain("google.com.hk") {
+  html,
+  body,
+  #main,
+  #rcnt,
+  #center_col,
+  #rhs,
+  #botstuff,
+  #searchform,
+  #gb,
+  #top_nav,
+  #appbar,
+  #search,
+  #taw,
+  #extrares,
+  .CvDJxb,
+  #tsf,
+  .tsf {
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+
+  /* Transparent Google footer bar (homepage and search results) */
+  #footer,
+  #footer div,
+  #footcnt,
+  #footcnt div,
+  #fbarcnt,
+  #fbar,
+  .f6F9Be,
+  footer,
+  footer div,
+  .acUsEb,
+  .Ij8KCd,
+  [role="contentinfo"] {
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+
+  /* Hide the Google AI sidebar (search results and homepage) and reclaim its space */
+  .aim-lhs-panel-container,
+  body > [data-below-delight],
+  html:has(#hplogo) .O1wTmf {
+    display: none !important;
+  }
+
+  html:has(#hplogo) .plsC5e {
+    margin-left: 0 !important;
+  }
+
+  body.srp:has(> .LZ2xrf),
+  body.srp:has(> [data-below-delight]) {
+    padding-left: 0 !important;
+  }
+
+  body.srp:has(> .LZ2xrf) .CTOaxb,
+  body.srp:has(> [data-below-delight]) .CTOaxb {
+    left: 0 !important;
+  }
+
+  /* Google 搜索框：半透明毛玻璃 */
+  .RNNXgb {
+    background-color: color-mix(in srgb, var(--xhUGwc, #202124) 55%, transparent) !important;
+    backdrop-filter: blur(18px) saturate(1.4) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(1.4) !important;
+    border-color: rgba(255, 255, 255, 0.14) !important;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25) !important;
+  }
+
+  .RNNXgb .SDkEP,
+  .RNNXgb .dRYYxd,
+  .RNNXgb .a4bIc {
+    background-color: transparent !important;
+  }
+
+  /* 去掉 Google AI 概览 / AI 模式底部渐变条及遮罩层 */
+  .Zze5V,
+  .RDmXvc,
+  .RdNMvc,
+  .LrrQLb,
+  .Jkzafd,
+  .Jzkafd,
+  .zNsLfb,
+  .inVh0e,
+  .oOpie,
+  .FR7ZSc,
+  .umNuof,
+  div[data-subtree="mfc"],
+  #m-x-content {
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+
+  /* AI 概览内容 / 来源卡片保持透明，不额外加卡片背景 */
+  .UxeQfc,
+  .s7d4ef,
+  .yXu61c,
+  .X6JNf,
+  .BERAof,
+  .oxbMzd,
+  .A5s9h,
+  .V9Wb7c,
+  .GVUPk,
+  .GyAeWb,
+  .A0hi5,
+  .Tme6jf {
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+
+  /* 展开按钮本身保留半透明毛玻璃 */
+  .h7Tj7e button,
+  .h7Tj7e [role="button"],
+  div.RDmXvc button,
+  div.RDmXvc [role="button"],
+  div.RDmXvc .Nn35F,
+  div.RDmXvc [jsname="rPRdsc"] {
+    background-color: color-mix(in srgb, var(--xhUGwc, #202124) 65%, transparent) !important;
+    background-image: none !important;
+    backdrop-filter: blur(18px) saturate(1.4) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(1.4) !important;
+    border: 1px solid rgba(255, 255, 255, 0.16) !important;
+    border-radius: 999px !important;
+  }
+
+  /* Google AI 提问输入框：半透明毛玻璃 */
+  .AgWCw,
+  .IbS5tc {
+    background-color: color-mix(in srgb, var(--xhUGwc, #202124) 55%, transparent) !important;
+    backdrop-filter: blur(18px) saturate(1.4) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(1.4) !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  }
+
+  .AgWCw .LmmD9,
+  .AgWCw .onLNDc,
+  .AgWCw .PlA8td,
+  .AgWCw .E9h5Ge,
+  .AgWCw .N4Fgg,
+  .LmmD9::after,
+  .onLNDc::after {
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+
+  /* 输入框内部用 aYn2S 变量画底色，统一覆盖为透明 */
+  .AgWCw,
+  .AgWCw *,
+  .IbS5tc,
+  .IbS5tc * {
+    --aYn2S: transparent !important;
+  }
+
+  .AgWCw::before,
+  .AgWCw::after,
+  .IbS5tc::before,
+  .IbS5tc::after {
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+
+  .AgWCw textarea,
+  .AgWCw [contenteditable] {
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+
+}
+
+@-moz-document domain("github.com") {
+  html,
+  body,
+  .application-main,
+  #start-of-content,
+  .js-header-wrapper,
+  header,
+  .Header,
+  .AppHeader,
+  .HeaderMktg,
+  .UnderlineNav,
+  .Layout,
+  .Layout-main,
+  .repository-content,
+  main {
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+}
+
+@-moz-document domain("youtube.com") {
+  html {
+    --yt-spec-base-background: transparent !important;
+  }
+
+  html,
+  body,
+  ytd-app,
+  ytd-page-manager,
+  ytd-browse,
+  ytd-watch-flexy,
+  ytd-search,
+  #columns,
+  #primary,
+  #secondary,
+  #content,
+  ytd-masthead,
+  #masthead-container,
+  ytd-rich-grid-renderer,
+  ytd-two-column-browse-results-renderer,
+  ytd-watch-metadata,
+  ytd-comments,
+  #comments {
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+}
+
+@-moz-document domain("reddit.com") {
+  html,
+  body,
+  shreddit-app,
+  shreddit-main,
+  shreddit-header,
+  #main-content,
+  main,
+  .main-container,
+  #container,
+  #header,
+  .side,
+  .content,
+  [data-testid="frontpage-sidebar"],
+  .sidebar {
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+}
+
+@-moz-document domain("bilibili.com") {
+  html,
+  body,
+  #app,
+  #i_cecream,
+  .bili-feed4,
+  .bili-header,
+  .bili-header__channel,
+  .bili-header__bar,
+  .bili-header__banner,
+  .fixed-header,
+  .bili-main,
+  .bili-layout,
+  .main-content,
+  .feed2,
+  .bili-grid,
+  .bili-dyn-list,
+  .video-list,
+  .bili-comments,
+  .comment-container {
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+}
